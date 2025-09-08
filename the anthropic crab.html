@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Red Pixel Crab – 18×12 grid</title>
+  <style>
+    :root { --size: 32px; } /* adjust this to scale sprite */
+
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #EFEEE6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sprite {
+      display: grid;
+      grid-template-columns: repeat(18, var(--size));
+      grid-auto-rows: var(--size);
+      image-rendering: pixelated; /* keep crisp */
+    }
+
+    .pixel      { width: var(--size); height: var(--size); }
+    .red        { background: #FF0000; }
+    .black      { background: #000000; }
+  </style>
+</head>
+<body>
+
+  <div class="sprite">
+    <!-- ROW 0 -->
+    <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+    <!-- ROW 1 -->
+    <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+    <!-- ROW 2 (eyes) -->
+    <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel black"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel black"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+    <!-- ROW 3 -->
+    <div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div>
+    <!-- ROW 4 -->
+    <div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div>
+    <!-- ROW 5 -->
+    <div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div>
+    <!-- ROW 6 -->
+    <div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div>
+    <!-- ROW 7 -->
+    <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+    <!-- ROW 8 -->
+    <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+    <!-- ROW 9 -->
+    <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+    <!-- ROW 10 (legs) -->
+    <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+    <!-- ROW 11 -->
+    <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel red"></div><div class="pixel red"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  </div>
+
+</body>
+</html>
